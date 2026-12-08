@@ -235,8 +235,11 @@ public struct API {
     
     /// Person details
     ///
+    /// Deprecated: the CoinPaprika API no longer serves `/v1/people/{id}`. Requests return 404.
+    ///
     /// - Parameter id: person id eg. satoshi-nakamoto
     /// - Returns: Request to perform
+    @available(*, deprecated, message: "The CoinPaprika API no longer serves /v1/people/{id}, so calls fail with 404. This method will be removed in the next major version.")
     public static func person(id: String) -> Request<Person> {
         return request(method: .get, path: "people/\(id)", ids: [id], params: nil)
     }

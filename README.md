@@ -172,7 +172,6 @@ Free tier:
 | `/coins/{id}/ohlcv/latest` | `coinLatestOhlcv(id:quote:)` |
 | `/coins/{id}/ohlcv/today` | `coinTodayOhlcv(id:quote:)` |
 | `/coins/{id}/ohlcv/historical` | `coinHistoricalOhlcv(id:start:end:limit:quote:)` |
-| `/people/{id}` | `person(id:)` |
 | `/tags`, `/tags/{id}` | `tags(additionalFields:)`, `tag(id:additionalFields:)` |
 | `/tickers`, `/tickers/{id}` | `tickers(quotes:page:)`, `ticker(id:quotes:)` |
 | `/tickers/{id}/historical` | `tickerHistory(id:start:end:limit:quote:interval:)` |

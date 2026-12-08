@@ -14,7 +14,6 @@ import CoinpaprikaNetworkingMocks
 class RequestTests: XCTestCase {
 
     let bitcoinId = "btc-bitcoin"
-    let personId = "charlie-lee"
     let binanceId = "binance"
 
     private let freeTierBaseUrl = URL(string: "https://api.coinpaprika.com/v1/")!
@@ -362,18 +361,6 @@ class RequestTests: XCTestCase {
             expectation.fulfill()
         }
         
-        waitForExpectations(timeout: 30)
-    }
-    
-    func testPersonRequest() {
-        let expectation = self.expectation(description: "Waiting for person details")
-
-        Coinpaprika.API.person(id: personId).perform { (response) in
-            let person = response.value
-            XCTAssertNotNil(person, "Person should exist")
-            expectation.fulfill()
-        }
-
         waitForExpectations(timeout: 30)
     }
     
@@ -1227,6 +1214,7 @@ class RequestTests: XCTestCase {
         assertRefused(Coinpaprika.API.coinEvents(id: "..\\x"))
     }
 
+    @available(*, deprecated)
     func testPersonRequestRefusesSeparatorsAndQueryCharacters() {
         assertRefused(Coinpaprika.API.person(id: "a/b"))
         assertRefused(Coinpaprika.API.person(id: "x?y=1"))

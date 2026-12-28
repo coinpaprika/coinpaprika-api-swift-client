@@ -12,7 +12,7 @@
 
 ## Usage
 
-This library provides convenient way to use [Coinpaprika.com API](https://api.coinpaprika.com/) in Swift.
+This library provides convenient way to use [Coinpaprika.com API](https://docs.coinpaprika.com) in Swift.
 
 [Coinpaprika](https://coinpaprika.com) delivers full market data to the world of crypto: coin prices, volumes, market caps, ATHs, return rates and more.
 
